@@ -229,6 +229,7 @@ the [EEGLAB license](https://sccn.ucsd.edu/eeglab/). All other files are
 
 If you use HyPyP in your research, please cite:
 
-> Dumas G, Bun F, Lachat F, et al. (2021). HyPyP: A Hyperscanning Python Pipeline for
-> inter-brain connectivity analysis. *Social Cognitive and Affective Neuroscience*, 16(1-2), 72–83.
+> Ayrolles A, Brun F, Chen P, Djalovski A, Beauxis Y, Delorme R, Bourgeron T, Dikker S, Dumas G.
+> (2021). HyPyP: a Hyperscanning Python Pipeline for inter-brain connectivity analysis.
+> *Social Cognitive and Affective Neuroscience*, 16(1-2), 72–83.
 > https://doi.org/10.1093/scan/nsaa141
